@@ -16,7 +16,6 @@ Cuaderno de Jupyter (`Python 3`) que plantea el problema de recibir una sucesió
 ## Ejecución
 - Clona o descarga Porcentaje de repeticion.ipynb en un directorio.
 - Abre el cuaderno en Jupyter Notebook, JupyterLab o Visual Studio Code con un kernel de Python 3.
-- Ejecuta las celdas de código en orden para generar la lista aleatoria y ver los porcentajes.
-
+- Ejecuta las celdas de código.
 ## Autor
 Angel Kenneth Sánchez Sandoval
